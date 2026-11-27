@@ -447,7 +447,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['sales-system-for-small-service-business', 'seo-for-consultants', 'ai-marketing-consultant'],
+    siblings: ['sales-system-for-small-service-business', 'seo-for-consultants', 'ai-marketing-consultant', 'ai-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 2,
     status: 'live',
@@ -479,7 +479,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['lead-generation-for-service-business', 'seo-for-consultants'],
+    siblings: ['lead-generation-for-service-business', 'seo-for-consultants', 'ai-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 2,
     status: 'live',
@@ -1659,7 +1659,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['ai-for-client-acquisition', 'b2b-marketing-consultant-india'],
+    siblings: ['ai-for-client-acquisition', 'b2b-marketing-consultant-india', 'ai-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList', 'Service', 'FAQPage'],
     publishWave: 6,
     // Published 2026-10-30 (Wave 6, page 1). GSC: "ai marketing consultant"
@@ -1716,7 +1716,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: 'marketing-for-professional-services',
-    siblings: ['lead-generation-for-service-business', 'get-clients-for-ca-firm', 'marketing-for-ip-firms', 'b2b-marketing-strategy-for-services'],
+    siblings: ['lead-generation-for-service-business', 'get-clients-for-ca-firm', 'marketing-for-ip-firms', 'b2b-marketing-strategy-for-services', 'ai-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-01 (Wave 6, page 2). GSC: "lead generation for
@@ -2015,6 +2015,74 @@ export const SEO_PAGES: Page[] = [
           question: 'How long does a B2B marketing strategy take to work?',
           answer:
             'Expect six to twelve months of steady work before it produces enquiries reliably. Earlier signs show up within a few months: prospects quoting your ideas back to you, and first calls that start from their problem rather than your credentials.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'ai-lead-generation',
+    url: '/blog/ai-lead-generation',
+    type: 'spoke',
+    title: 'AI Lead Generation for B2B Services Firms',
+    metaDescription:
+      'AI lead generation tools find, research and draft faster than any person. For a services firm they only work once you know exactly who to look for and why.',
+    primaryKeyword: 'ai lead generation',
+    secondaryKeywords: [
+      'ai for lead generation',
+      'ai lead generation tools',
+      'ai tools for lead generation',
+      'ai agents for lead generation',
+      'free ai tools for lead generation',
+    ],
+    clearLetter: 'E',
+    parent: PILLAR,
+    siblings: ['ai-for-client-acquisition', 'ai-marketing-consultant', 'cold-outreach-for-consultants', 'lead-generation-for-professional-services'],
+    schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
+    publishWave: 6,
+    // Published 2026-11-27 (Wave 6, page 7). DataForSEO topic list #3:
+    // "ai for lead generation" / "ai lead generation" 480/mo India each.
+    // Briefed as tools + agents (which AI does which job) so it does not
+    // compete with ai-for-client-acquisition, which owns the weekly routine.
+    status: 'live',
+    brief: {
+      angle:
+        'The Fort Kochi fishing net: AI tools haul up whatever swims past, but a services firm needs twenty right firms, not five thousand leads. AI does the volume; a person does the judgement, and the judgement is a marketing decision made first.',
+      outline: [
+        'What is AI lead generation?',
+        'How to use AI for leads: the four jobs it does well',
+        'AI lead generation tools, sorted by job',
+        'Can ChatGPT do lead generation?',
+        'AI agents for lead generation: what they do today',
+        'Why AI lead generation fails for most services firms',
+        'A simple AI lead generation setup for a small firm',
+        'Which AI is best for lead generation?',
+      ],
+      handoffLine: 'Fast tools, but still no enquiries?',
+      faqs: [
+        {
+          question: 'How do you use AI for lead generation?',
+          answer:
+            'Use it for four jobs: building a list of firms that fit your buyer, researching each account, drafting the first message, and sorting replies. Keep a person on the decisions: who is worth contacting, what to say, and when to stop.',
+        },
+        {
+          question: 'Can ChatGPT do lead generation?',
+          answer:
+            'Partly. ChatGPT is very good at researching an account and drafting a first message. It is not a contact database, so ask it for a list of names and it may invent people. Get the list from your network or LinkedIn Sales Navigator, then use ChatGPT for research and drafts.',
+        },
+        {
+          question: 'Which AI is best for lead generation?',
+          answer:
+            'For most small services firms, a general AI assistant such as ChatGPT, Claude or Gemini for research and drafting, plus one list source such as LinkedIn Sales Navigator. Specialist tools like Clay or Apollo earn their place only when you contact more accounts than one person can research by hand.',
+        },
+        {
+          question: 'Are there free AI tools for lead generation?',
+          answer:
+            'Yes. A free AI assistant can research accounts and draft messages, LinkedIn’s free search can build a small list, and a spreadsheet can hold it. Most services firms contacting a few dozen accounts a month do not need a paid stack.',
+        },
+        {
+          question: 'Do AI agents for lead generation work?',
+          answer:
+            'They work well for research: an agent that studies thirty accounts overnight and leaves a summary of each saves real time. Letting an agent write and send outreach unsupervised is risky for a services firm, because the first message is the buyer’s first evidence of how you think.',
         },
       ],
     },

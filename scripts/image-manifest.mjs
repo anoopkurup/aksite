@@ -1434,4 +1434,29 @@ export const posts = [
       ),
     ],
   },
+  {
+    slug: 'ai-lead-generation',
+    hero: img(
+      'A wide net catches everything; the right catch is one',
+      'Metaphor: on white, a large navy-outlined square fishing net drawn as a simple grid of thin navy lines, hanging from two thin navy poles that meet at the top like a cantilevered shore net. Many tiny navy-outlined circles sit inside the net. Exactly one small solid orange circle sits among them. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+    ),
+    inlines: [
+      img(
+        'Four jobs AI does in lead generation',
+        'Subject: on white, four navy-outlined circles in a horizontal row, evenly spaced, joined left to right by a thin navy line. The second circle from the left is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Research and draft by AI, judgement by a person',
+        'Subject: on white, a navy-outlined rectangle on the left representing a draft, with three thin navy horizontal lines inside it, joined by a thin navy arrow to a simple navy-outlined human head and shoulders silhouette on the right. A small solid orange tick mark sits beside the head. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'AI amplifies the message it is given',
+        'Subject: on white, one small navy-outlined circle on the left with many thin navy lines fanning out to the right in a wide cone, each ending at a tiny navy dot. Only one of the tiny dots, near the centre of the cone, is solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'A small weekly setup: list, research, write, review',
+        'Subject: on white, a horizontal row of seven small navy-outlined squares like days of a week. Above one of the squares sits a short stack of four thin navy horizontal lines. That one square is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+    ],
+  },
 ];
