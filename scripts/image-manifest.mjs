@@ -1459,4 +1459,29 @@ export const posts = [
       ),
     ],
   },
+  {
+    slug: 'account-based-marketing-for-services',
+    hero: img(
+      'A known list, each one invited by hand',
+      'Metaphor: on white, a grid of twelve small navy-outlined envelopes arranged in three neat rows of four, evenly spaced. Exactly one envelope is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+    ),
+    inlines: [
+      img(
+        'Broad lead generation versus a chosen list of accounts',
+        'Subject: on white, two panels side by side. Left panel: a scatter of many tiny navy-outlined circles spread loosely. Right panel: five navy-outlined squares in a tidy vertical column. The top square on the right is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Each account gets its own touch',
+        'Subject: on white, one navy-outlined square on the left joined by three thin navy lines to three different small navy-outlined shapes on the right: a circle, a triangle and a small rectangle. The circle is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Measure accounts moving, not leads counted',
+        'Subject: on white, four tall thin navy-outlined rectangles (outline only, white inside, not filled) standing on a baseline in a row. The leftmost is the tallest and each one to its right is shorter, so the shortest stands at the far right. A small solid orange circle sits on top of the shortest, rightmost rectangle. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Several people inside one account',
+        'Subject: on white, a large navy-outlined rectangle like a building outline containing three simple navy-outlined human head and shoulders silhouettes in a row. The tallest silhouette has a small solid orange dot above it. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+    ],
+  },
 ];

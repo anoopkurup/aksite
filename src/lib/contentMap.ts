@@ -479,7 +479,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['lead-generation-for-service-business', 'seo-for-consultants', 'ai-lead-generation'],
+    siblings: ['lead-generation-for-service-business', 'seo-for-consultants', 'ai-lead-generation', 'account-based-marketing-for-services'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 2,
     status: 'live',
@@ -1337,7 +1337,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'C',
     parent: PILLAR,
-    siblings: ['how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services'],
+    siblings: ['how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services', 'account-based-marketing-for-services'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 5,
     // Published 2026-08-31 (Wave 5, spoke 1 of 8 — positioning cluster anchor).
@@ -1716,7 +1716,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: 'marketing-for-professional-services',
-    siblings: ['lead-generation-for-service-business', 'get-clients-for-ca-firm', 'marketing-for-ip-firms', 'b2b-marketing-strategy-for-services', 'ai-lead-generation'],
+    siblings: ['lead-generation-for-service-business', 'get-clients-for-ca-firm', 'marketing-for-ip-firms', 'b2b-marketing-strategy-for-services', 'ai-lead-generation', 'account-based-marketing-for-services'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-01 (Wave 6, page 2). GSC: "lead generation for
@@ -2036,7 +2036,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['ai-for-client-acquisition', 'ai-marketing-consultant', 'cold-outreach-for-consultants', 'lead-generation-for-professional-services'],
+    siblings: ['ai-for-client-acquisition', 'ai-marketing-consultant', 'cold-outreach-for-consultants', 'lead-generation-for-professional-services', 'account-based-marketing-for-services'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-27 (Wave 6, page 7). DataForSEO topic list #3:
@@ -2083,6 +2083,80 @@ export const SEO_PAGES: Page[] = [
           question: 'Do AI agents for lead generation work?',
           answer:
             'They work well for research: an agent that studies thirty accounts overnight and leaves a summary of each saves real time. Letting an agent write and send outreach unsupervised is risky for a services firm, because the first message is the buyer’s first evidence of how you think.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'account-based-marketing-for-services',
+    url: '/blog/account-based-marketing-for-services',
+    type: 'spoke',
+    title: 'Account-Based Marketing for Small Services Firms',
+    metaDescription:
+      'Account-based marketing for a services firm with twenty target accounts and no marketing team: what ABM means, the steps, an example, and what to measure.',
+    primaryKeyword: 'account based marketing',
+    secondaryKeywords: [
+      'what is account based marketing',
+      'abm account based marketing',
+      'account based marketing strategy',
+      'b2b account based marketing',
+      'account based marketing techniques',
+      'account based marketing software',
+    ],
+    clearLetter: 'E',
+    parent: PILLAR,
+    siblings: ['cold-outreach-for-consultants', 'ai-lead-generation', 'positioning-for-consulting-firms', 'lead-generation-for-professional-services'],
+    schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
+    publishWave: 6,
+    // Published 2026-11-29 (Wave 6, page 8). DataForSEO topic list #5:
+    // "account based marketing" 1,300/mo India. SERP is enterprise ABM
+    // guides; the gap is ABM for a firm with ~20 accounts and no team.
+    status: 'live',
+    brief: {
+      angle:
+        'The Indian wedding invitation list: nobody advertises a wedding; you choose three hundred families, deliver each card by hand, and call the elder first. ABM is that, done for twenty accounts, and it only works once the position gives a stranger a reason to care.',
+      outline: [
+        'What is account-based marketing?',
+        'Why ABM fits a small services firm',
+        'ABM vs traditional lead generation',
+        'An account-based marketing strategy in six steps',
+        'ABM techniques that need no marketing team',
+        'An example of account-based marketing',
+        'Do you need account-based marketing software?',
+        'How to measure account-based marketing',
+        'When ABM is the wrong choice',
+      ],
+      handoffLine: 'Twenty accounts you want, and none of them knows you yet?',
+      faqs: [
+        {
+          question: 'What does an ABM strategy mean?',
+          answer:
+            'An account-based marketing strategy means choosing the specific companies you want as clients first, then aiming your marketing at the people inside them. Instead of attracting a broad audience and sorting the enquiries, you decide who is worth winning and plan what each of them sees from you.',
+        },
+        {
+          question: 'Can you give me an example of ABM marketing?',
+          answer:
+            'A compliance consulting firm lists twenty-two mid-sized auto component makers, finds the quality head and managing director at each, and writes one article on new export requirements. The founder sends it personally to each quality head, then invites the interested ones to a small breakfast discussion. A few of those become readiness reviews.',
+        },
+        {
+          question: 'What are the steps in creating an account-based marketing strategy?',
+          answer:
+            'Six steps: choose the accounts from the pattern in your best past clients, map the two or three people who matter in each, find a reason the problem matters to them now, plan a few useful touches, start the conversation personally, and review the list monthly by account rather than by lead.',
+        },
+        {
+          question: 'Is account-based marketing only for large companies?',
+          answer:
+            'No. A small services firm that needs ten to thirty new clients a year is well suited to it, because the list is short enough to research by hand and each client is worth the effort. Large companies need software to do at scale what a small firm can do with a spreadsheet.',
+        },
+        {
+          question: 'How many accounts should a small firm target with ABM?',
+          answer:
+            'Start with twenty to fifty. That is enough to learn whether the list and the message are right, and few enough that one person can give each account real attention in two or three hours a week.',
+        },
+        {
+          question: 'Do you need account-based marketing software?',
+          answer:
+            'Not at the start. A spreadsheet or simple CRM and LinkedIn Sales Navigator cover twenty to fifty accounts. Dedicated ABM platforms make sense when you are following more accounts than one person can track by hand and have a team to act on the data.',
         },
       ],
     },
