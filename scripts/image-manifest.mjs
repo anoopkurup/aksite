@@ -1484,4 +1484,29 @@ export const posts = [
       ),
     ],
   },
+  {
+    slug: 'personal-branding-for-consultants',
+    hero: img(
+      'The name people say when you are not in the room',
+      'Metaphor: on white, three small navy-outlined speech bubbles arranged in a loose arc, each with a thin navy line pointing down to the same single point below them. At that point sits one small solid orange circle. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+    ),
+    inlines: [
+      img(
+        'Posting amplifies whatever you are already known for',
+        'Subject: on white, a simple navy-outlined loudspeaker on the left facing right. In front of it, three concentric navy arcs spread outward. Between the speaker and the first arc sits one small shape: a solid orange circle. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Profile, posts and conversations on one problem',
+        'Subject: on white, three navy-outlined rectangles of equal size side by side like cards, evenly spaced. Each card holds a few thin navy horizontal lines. A single thin navy line runs underneath all three cards, joining them. One small solid orange dot sits in the centre card. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'One problem, one body of work, one place to be seen',
+        'Subject: on white, a short neat stack of five thin navy-outlined rectangles like papers, standing on a baseline. Beside the stack stands one navy-outlined circle on a thin vertical stem like a signpost. The top paper of the stack is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'A reputation that travels without you',
+        'Subject: on white, a small navy-outlined circle on the left connected by thin navy lines to four navy-outlined circles, each of which connects onward to two more small navy circles further right, like a spreading tree. The original circle on the left is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+    ],
+  },
 ];

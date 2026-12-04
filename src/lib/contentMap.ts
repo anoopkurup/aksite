@@ -1337,7 +1337,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'C',
     parent: PILLAR,
-    siblings: ['how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services', 'account-based-marketing-for-services'],
+    siblings: ['how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services', 'account-based-marketing-for-services', 'personal-branding-for-consultants'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 5,
     // Published 2026-08-31 (Wave 5, spoke 1 of 8 — positioning cluster anchor).
@@ -1463,7 +1463,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['b2b-brand-awareness-small-firms', 'founder-brand-vs-company-brand', 'thought-leadership-for-services-firms'],
+    siblings: ['b2b-brand-awareness-small-firms', 'founder-brand-vs-company-brand', 'thought-leadership-for-services-firms', 'personal-branding-for-consultants'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 5,
     // Published 2026-09-10 (Wave 5, spoke 4 of 8 — visibility & brand cluster anchor).
@@ -1539,7 +1539,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'R',
     parent: PILLAR,
-    siblings: ['brand-building-for-professional-services', 'b2b-brand-awareness-small-firms', 'thought-leadership-for-services-firms'],
+    siblings: ['brand-building-for-professional-services', 'b2b-brand-awareness-small-firms', 'thought-leadership-for-services-firms', 'personal-branding-for-consultants'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 5,
     // Published 2026-09-15 (Wave 5, spoke 6 of 8 — visibility & brand cluster).
@@ -1836,7 +1836,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['seo-for-consultants', 'brand-building-for-professional-services', 'founder-brand-vs-company-brand', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services'],
+    siblings: ['seo-for-consultants', 'brand-building-for-professional-services', 'founder-brand-vs-company-brand', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services', 'personal-branding-for-consultants'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-12 (Wave 6, page 4). GSC had no uncovered query; picked from
@@ -1902,7 +1902,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: 'marketing-for-professional-services',
-    siblings: ['positioning-for-consulting-firms', 'lead-generation-for-service-business', 'thought-leadership-for-services-firms', 'seo-for-consultants', 'b2b-marketing-strategy-for-services'],
+    siblings: ['positioning-for-consulting-firms', 'lead-generation-for-service-business', 'thought-leadership-for-services-firms', 'seo-for-consultants', 'b2b-marketing-strategy-for-services', 'personal-branding-for-consultants'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-15 (Wave 6, page 5). DataForSEO topic list #1:
@@ -2157,6 +2157,84 @@ export const SEO_PAGES: Page[] = [
           question: 'Do you need account-based marketing software?',
           answer:
             'Not at the start. A spreadsheet or simple CRM and LinkedIn Sales Navigator cover twenty to fifty accounts. Dedicated ABM platforms make sense when you are following more accounts than one person can track by hand and have a team to act on the data.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'personal-branding-for-consultants',
+    url: '/blog/personal-branding-for-consultants',
+    type: 'spoke',
+    title: 'Personal Branding for Consultants: Be the Name People Say',
+    metaDescription:
+      'Personal branding for consultants without the photo shoot: what it is, how to build one on LinkedIn and offline, Indian examples, and where to start.',
+    primaryKeyword: 'personal branding for consultants',
+    secondaryKeywords: [
+      'personal branding',
+      'personal branding linkedin',
+      'personal branding for consultants in india',
+      'personal brand examples',
+      'how to build a personal brand',
+      'personal branding consultant',
+    ],
+    clearLetter: 'C',
+    parent: PILLAR,
+    siblings: ['founder-brand-vs-company-brand', 'positioning-for-consulting-firms', 'thought-leadership-for-services-firms', 'brand-building-for-professional-services', 'how-to-market-a-consulting-firm'],
+    schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
+    publishWave: 6,
+    // Published 2026-12-04 (Wave 6, page 9). DataForSEO topic list #6:
+    // "personal branding for consultants" 1,300/mo India. SERP is generic
+    // personal-branding guides and branding agencies; the gap is a
+    // consultant's brand as a positioning question, in an Indian context.
+    // Distinct from founder-brand-vs-company-brand (building the brand vs
+    // moving it into the firm); the two cross-link.
+    status: 'live',
+    brief: {
+      angle:
+        'The housing society WhatsApp group: someone asks for a good CA and two replies name the same person. A personal brand is a name attached to one problem, said by someone else when you are not in the room. It starts with positioning, not posting.',
+      outline: [
+        'What is personal branding?',
+        'Why a consultant needs a personal brand more than most',
+        'Personal branding starts with positioning, not posting',
+        'How to build a personal brand in five steps',
+        'Personal branding on LinkedIn',
+        'Personal branding for consultants in India',
+        'Personal brand examples from consulting',
+        'What are the 7 pillars of personal branding?',
+        'Personal brand or firm brand?',
+        'Do you need a personal branding consultant?',
+      ],
+      handoffLine: 'Known by everyone who has worked with you, and nobody else?',
+      faqs: [
+        {
+          question: 'What is personal branding for a consultant?',
+          answer:
+            'It is the reputation you hold for solving one particular problem, as other people describe it when you are not there. For a consultant it answers three questions a buyer has before contacting you: what you know, who you have done it for, and whether you are the kind of person they want in the room.',
+        },
+        {
+          question: 'How do I build a personal brand as a consultant?',
+          answer:
+            'Choose the one problem you want to be known for, write down your point of view on it, build a body of work people can read and forward, show up on one main channel every week, and collect proof from clients. Start with the position; posting without one only spreads a vague message further.',
+        },
+        {
+          question: 'How do you brand yourself professionally?',
+          answer:
+            'Be specific about who you work with and on what, and say it the same way everywhere: your LinkedIn headline, your bio, your introductions. Then teach rather than boast. Explaining clearly how you think about a problem builds more trust than any list of credentials.',
+        },
+        {
+          question: 'What are the 7 pillars of personal branding?',
+          answer:
+            'Lists vary, but most include authenticity, consistency, visibility, expertise, value, relationships and storytelling. For a consultant they compress into three: a clear position, a body of work, and a steady presence. Without the first, the other six have nothing to carry.',
+        },
+        {
+          question: 'Is LinkedIn enough for personal branding in India?',
+          answer:
+            'LinkedIn is where most Indian B2B buyers check you, so the profile and a weekly rhythm of useful posts matter. But much reputation in India travels through WhatsApp groups, alumni networks and industry associations, so a talk or a column in the right association often counts for more than online reach.',
+        },
+        {
+          question: 'What does a personal branding consultant do?',
+          answer:
+            'Usually three things: help you decide what to be known for, package it with a profile, bio and photographs, and produce content such as ghostwritten posts. The first is the valuable part and the hardest to do alone. Ask whether they start with your positioning or with your photographs.',
         },
       ],
     },
