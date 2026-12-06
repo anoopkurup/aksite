@@ -199,7 +199,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['cold-outreach-for-consultants', 'founder-led-sales-trap', 'lead-generation-for-professional-services', 'how-to-market-a-consulting-firm'],
+    siblings: ['cold-outreach-for-consultants', 'founder-led-sales-trap', 'lead-generation-for-professional-services', 'how-to-market-a-consulting-firm', 'linkedin-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 1,
     // Published 2026-07-27 (Wave 1, spoke 3 of 5).
@@ -479,7 +479,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['lead-generation-for-service-business', 'seo-for-consultants', 'ai-lead-generation', 'account-based-marketing-for-services'],
+    siblings: ['lead-generation-for-service-business', 'seo-for-consultants', 'ai-lead-generation', 'account-based-marketing-for-services', 'linkedin-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 2,
     status: 'live',
@@ -2036,7 +2036,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['ai-for-client-acquisition', 'ai-marketing-consultant', 'cold-outreach-for-consultants', 'lead-generation-for-professional-services', 'account-based-marketing-for-services'],
+    siblings: ['ai-for-client-acquisition', 'ai-marketing-consultant', 'cold-outreach-for-consultants', 'lead-generation-for-professional-services', 'account-based-marketing-for-services', 'linkedin-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-27 (Wave 6, page 7). DataForSEO topic list #3:
@@ -2105,7 +2105,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['cold-outreach-for-consultants', 'ai-lead-generation', 'positioning-for-consulting-firms', 'lead-generation-for-professional-services'],
+    siblings: ['cold-outreach-for-consultants', 'ai-lead-generation', 'positioning-for-consulting-firms', 'lead-generation-for-professional-services', 'linkedin-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-29 (Wave 6, page 8). DataForSEO topic list #5:
@@ -2179,7 +2179,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'C',
     parent: PILLAR,
-    siblings: ['founder-brand-vs-company-brand', 'positioning-for-consulting-firms', 'thought-leadership-for-services-firms', 'brand-building-for-professional-services', 'how-to-market-a-consulting-firm'],
+    siblings: ['founder-brand-vs-company-brand', 'positioning-for-consulting-firms', 'thought-leadership-for-services-firms', 'brand-building-for-professional-services', 'how-to-market-a-consulting-firm', 'linkedin-lead-generation'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-12-04 (Wave 6, page 9). DataForSEO topic list #6:
@@ -2235,6 +2235,89 @@ export const SEO_PAGES: Page[] = [
           question: 'What does a personal branding consultant do?',
           answer:
             'Usually three things: help you decide what to be known for, package it with a profile, bio and photographs, and produce content such as ghostwritten posts. The first is the valuable part and the hardest to do alone. Ask whether they start with your positioning or with your photographs.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'linkedin-lead-generation',
+    url: '/blog/linkedin-lead-generation',
+    type: 'spoke',
+    title: 'LinkedIn Lead Generation for B2B Services Firms',
+    metaDescription:
+      'LinkedIn lead generation for B2B services firms: the profile, posts and conversations that bring enquiries, Sales Navigator, lead gen forms and a routine.',
+    primaryKeyword: 'linkedin lead generation',
+    secondaryKeywords: [
+      'linkedin for lead generation',
+      'linkedin b2b lead generation',
+      'linkedin sales navigator for lead generation',
+      'lead generation form linkedin',
+      'linkedin lead generation tools',
+      'linkedin ads for lead generation',
+      'linkedin lead generation services',
+    ],
+    clearLetter: 'L',
+    parent: PILLAR,
+    siblings: ['cold-outreach-for-consultants', 'personal-branding-for-consultants', 'lead-generation-for-service-business', 'account-based-marketing-for-services', 'ai-lead-generation'],
+    schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
+    publishWave: 6,
+    // Published 2026-12-06 (Wave 6, page 10). DataForSEO topic list #7:
+    // "linkedin lead generation" 590/mo India (+ six 590 variants). SERP is
+    // agency service pages and strategy listicles. This page owns the whole
+    // LinkedIn system (profile, posts, conversations, Sales Navigator, ads);
+    // cold-outreach-for-consultants owns the message itself and the legacy
+    // linkedin-content-system post owns the posting rhythm. Both linked down.
+    status: 'live',
+    brief: {
+      angle:
+        'The trade fair: one exhibitor presses brochures into every hand in the aisle, the other has a stall people stop at. LinkedIn is a trade fair that never closes; it works for services firms as a trust channel, not a volume channel.',
+      outline: [
+        'Is LinkedIn good for lead generation?',
+        'Why most LinkedIn lead generation fails',
+        'How to generate leads with LinkedIn: profile, posts, conversations',
+        'Using LinkedIn Sales Navigator for lead generation',
+        'LinkedIn lead gen forms and ads: when they make sense',
+        'LinkedIn lead generation tools and automation',
+        'A weekly LinkedIn routine for a services firm',
+        'What is the 4-1-1 rule on LinkedIn?',
+        'LinkedIn lead generation services: should you outsource it?',
+      ],
+      handoffLine: 'Busy on LinkedIn, quiet in the inbox?',
+      faqs: [
+        {
+          question: 'How do I generate leads with LinkedIn?',
+          answer:
+            'Work in three parts, in order. Make your profile say who you help and with what problem. Post one or two useful pieces a week on that problem. Then start conversations: reply to people who engage, and send short personal messages to good-fit prospects with a clear reason to write now. Most enquiries come from the conversations.',
+        },
+        {
+          question: 'Is LinkedIn good for lead generation for B2B services?',
+          answer:
+            'Yes. Buyers of B2B services check you on LinkedIn even when they heard your name elsewhere, so it is usually the best channel after referrals. It works as a trust channel rather than a volume channel: careful messages and useful posts build trust, mass automated outreach damages it.',
+        },
+        {
+          question: 'What is a lead generation form on LinkedIn?',
+          answer:
+            'A form attached to a LinkedIn ad that opens inside LinkedIn already filled in with the person\'s name, email, company and job title from their profile. They submit it without leaving the app. Because it is so easy, it usually collects more leads than sending people to a website, though some are only mildly curious.',
+        },
+        {
+          question: 'Are LinkedIn lead gen forms free?',
+          answer:
+            'Creating the form costs nothing, but it only runs with a paid ad campaign, so in practice you pay for it through ad spend. Organic lead generation on LinkedIn, through your profile, posts and messages, costs time rather than money.',
+        },
+        {
+          question: 'How much does a lead cost on LinkedIn?',
+          answer:
+            'It varies widely with your audience, offer and targeting, so treat published averages with care. LinkedIn is one of the costlier ad platforms per click, and a services firm with a small, specific market usually pays more per useful lead than expected. Run ads only once your profile and offer are clear.',
+        },
+        {
+          question: 'Is Sales Navigator worth it for lead generation?',
+          answer:
+            'For a services firm with a defined market, usually yes. It does not find more people so much as help you find the right few: saved searches by industry, size and role, alerts for job changes and company news, and account views that show everyone involved in a decision. It does not write the message for you.',
+        },
+        {
+          question: 'What is the 4-1-1 rule on LinkedIn?',
+          answer:
+            'A content ratio: for every six posts, four are useful content for your audience, one shares someone else\'s work, and one promotes your own offer. It keeps a feed from becoming a stream of pitches. For a services firm, what matters more is that the useful posts all address the same problem.',
         },
       ],
     },

@@ -1509,4 +1509,29 @@ export const posts = [
       ),
     ],
   },
+  {
+    slug: 'linkedin-lead-generation',
+    hero: img(
+      'The stall people stop at, not the brochure in the aisle',
+      'Metaphor: on white, a simple navy-outlined exhibition stall seen from the front: two thin posts, a flat roof line and a blank banner rectangle across the top. Inside the stall, one small navy-outlined figure. In front of the stall, three small navy-outlined figures stand in a short queue. The blank banner is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+    ),
+    inlines: [
+      img(
+        'The aisle pitch versus the stall people stop at',
+        'Subject: on white, split into two halves by empty space. Left half: many small navy-outlined rectangles like brochures scattered loosely and tilted in different directions. Right half: one neat navy-outlined rectangle with a single thin navy line leading to it from a small navy-outlined circle. The single neat rectangle on the right has a solid orange top edge. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Profile, posts and conversations, in order',
+        'Subject: on white, three navy-outlined shapes in a row from left to right, joined by thin navy arrows: a tall rectangle like a profile card with a small circle at the top, a square holding three thin horizontal lines like a post, and two overlapping speech bubbles. The two speech bubbles on the right are the last step; one of them is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Organic presence first, paid reach as an amplifier',
+        'Subject: on white, a simple navy-outlined house-like stall shape standing on a baseline. To its left, a small navy-outlined megaphone points towards it with three short navy lines. The stall has a small solid orange door. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'A weekly rhythm: post, comment, converse, follow up',
+        'Subject: on white, a row of five equal navy-outlined squares like days of a week, evenly spaced along a thin navy baseline. Each square holds one or two thin navy horizontal lines. Small navy dots sit under every square. The last square on the right holds a small solid orange tick mark. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+    ],
+  },
 ];
