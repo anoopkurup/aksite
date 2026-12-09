@@ -1337,7 +1337,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'C',
     parent: PILLAR,
-    siblings: ['how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services', 'account-based-marketing-for-services', 'personal-branding-for-consultants'],
+    siblings: ['how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'how-to-market-a-consulting-firm', 'b2b-marketing-strategy-for-services', 'account-based-marketing-for-services', 'personal-branding-for-consultants', 'ideal-customer-profile'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 5,
     // Published 2026-08-31 (Wave 5, spoke 1 of 8 — positioning cluster anchor).
@@ -1385,7 +1385,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'C',
     parent: PILLAR,
-    siblings: ['positioning-for-consulting-firms', 'b2b-messaging-framework'],
+    siblings: ['positioning-for-consulting-firms', 'b2b-messaging-framework', 'ideal-customer-profile'],
     schema: ['BlogPosting', 'BreadcrumbList'],
     publishWave: 5,
     // Published 2026-09-02 (Wave 5, spoke 2 of 8 — positioning cluster).
@@ -1417,7 +1417,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'C',
     parent: PILLAR,
-    siblings: ['positioning-for-consulting-firms', 'how-to-differentiate-b2b-services-firm'],
+    siblings: ['positioning-for-consulting-firms', 'how-to-differentiate-b2b-services-firm', 'ideal-customer-profile'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 5,
     // Published 2026-09-07 (Wave 5, spoke 3 of 8 — positioning cluster complete).
@@ -2105,7 +2105,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'E',
     parent: PILLAR,
-    siblings: ['cold-outreach-for-consultants', 'ai-lead-generation', 'positioning-for-consulting-firms', 'lead-generation-for-professional-services', 'linkedin-lead-generation'],
+    siblings: ['cold-outreach-for-consultants', 'ai-lead-generation', 'positioning-for-consulting-firms', 'lead-generation-for-professional-services', 'linkedin-lead-generation', 'ideal-customer-profile'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-11-29 (Wave 6, page 8). DataForSEO topic list #5:
@@ -2258,7 +2258,7 @@ export const SEO_PAGES: Page[] = [
     ],
     clearLetter: 'L',
     parent: PILLAR,
-    siblings: ['cold-outreach-for-consultants', 'personal-branding-for-consultants', 'lead-generation-for-service-business', 'account-based-marketing-for-services', 'ai-lead-generation'],
+    siblings: ['cold-outreach-for-consultants', 'personal-branding-for-consultants', 'lead-generation-for-service-business', 'account-based-marketing-for-services', 'ai-lead-generation', 'ideal-customer-profile'],
     schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
     publishWave: 6,
     // Published 2026-12-06 (Wave 6, page 10). DataForSEO topic list #7:
@@ -2318,6 +2318,88 @@ export const SEO_PAGES: Page[] = [
           question: 'What is the 4-1-1 rule on LinkedIn?',
           answer:
             'A content ratio: for every six posts, four are useful content for your audience, one shares someone else\'s work, and one promotes your own offer. It keeps a feed from becoming a stream of pitches. For a services firm, what matters more is that the useful posts all address the same problem.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'ideal-customer-profile',
+    url: '/blog/ideal-customer-profile',
+    type: 'spoke',
+    title: 'Ideal Customer Profile for a B2B Services Firm',
+    metaDescription:
+      'What an ideal customer profile (ICP) is, why a services firm needs a different one, how to define yours from your best clients, plus a template, example.',
+    primaryKeyword: 'ideal customer profile',
+    secondaryKeywords: [
+      'icp ideal customer profile',
+      'ideal customer profile template',
+      'what is an ideal customer profile',
+      'ideal customer profile example',
+      'ideal customer profile vs buyer persona',
+      'how to define your ideal customer profile',
+    ],
+    clearLetter: 'C',
+    parent: PILLAR,
+    siblings: ['positioning-for-consulting-firms', 'how-to-differentiate-b2b-services-firm', 'b2b-messaging-framework', 'account-based-marketing-for-services', 'linkedin-lead-generation'],
+    schema: ['BlogPosting', 'BreadcrumbList', 'FAQPage'],
+    publishWave: 6,
+    // Published 2026-12-09 (Wave 6, page 11). DataForSEO topic list #8:
+    // "ideal customer profile" 480/mo India ("icp" 40,500 is mostly other
+    // meanings). SERP is SaaS definitions and template pages. Angle: a services
+    // ICP is problem + trigger + buyer + fit signals, not firmographics alone.
+    // Carries a copyable template and an illustrative (composite) example.
+    status: 'live',
+    brief: {
+      angle:
+        'The matrimonial column: age, height, education, city. True and checkable, and silent on whether the marriage will work. Most services firms write their ICP the same way; the parts that decide fit (problem, trigger, buyer, fit signals) are the ones left out.',
+      outline: [
+        'What is an ideal customer profile (ICP)?',
+        "Why a services firm's ICP looks different",
+        'Ideal customer profile vs buyer persona',
+        'How to define your ideal customer profile: start with your best clients',
+        'The five parts of a services firm ICP',
+        'Ideal customer profile template',
+        'An ideal customer profile example',
+        'What makes a good customer profile?',
+        'Using your ICP: positioning, lead generation and saying no',
+        'What is the rule of 7 in B2B?',
+      ],
+      handoffLine: 'Wrong clients, or just not enough of the right ones?',
+      faqs: [
+        {
+          question: 'What is an ideal customer profile (ICP)?',
+          answer:
+            'A short description of the kind of organisation that gets the most value from your work and gives you the most value back. It describes a company, not a person: its size, sector and situation, the problem it has, what makes it ready to act, and who decides. It is the clients you would clone if you could.',
+        },
+        {
+          question: 'How do I identify my ICP?',
+          answer:
+            'Start from your own client list, not from imagination. List your last 15 to 20 clients, mark the ones where you got a clear result, the work was valued and paid for, and you would happily take ten more like them. Then look at what those clients shared: the problem, the trigger, the buyer, how they found you. Do the same for your worst clients to find warning signs.',
+        },
+        {
+          question: 'What is the difference between an ideal customer profile and a buyer persona?',
+          answer:
+            'An ideal customer profile describes the organisation you should spend time on. A buyer persona describes a person inside it: their role, worries and what they need to see before saying yes. For a services firm, define the ICP first, then write personas for the two or three people involved in a decision.',
+        },
+        {
+          question: 'What should an ideal customer profile template include?',
+          answer:
+            'For a services firm, five parts: the firm (sector, size, location, stage), the problem in the client\'s own words, the trigger that makes them act now, the buyer (who feels the problem and who signs off), and fit signals, both good signs and warning signs. Add where these clients look for help, so the profile turns into a plan.',
+        },
+        {
+          question: 'What makes a good customer profile?',
+          answer:
+            'It excludes most of the market, it is led by the problem rather than the sector, it is specific enough to build a list of real companies from, and everyone in the firm describes the ideal client the same way. If your profile would fit half the companies in India, it is a description of the market, not a choice.',
+        },
+        {
+          question: 'What are the four customer profiles?',
+          answer:
+            'The phrase usually refers to four buyer personality types often taught in sales training, such as driver, analytical, amiable and expressive. They describe how a person likes to be sold to, which is useful in a meeting, but they are not an ideal customer profile. An ICP decides which companies you should meet in the first place.',
+        },
+        {
+          question: 'What is the rule of 7 in B2B?',
+          answer:
+            'A marketing rule of thumb that a buyer needs to come across you around seven times before acting. In B2B services it is often more. The touches only add up if they land on the same people, which is why a narrow ideal customer profile makes the rest of your marketing work harder for the same effort.',
         },
       ],
     },

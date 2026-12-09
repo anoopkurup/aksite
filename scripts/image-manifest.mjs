@@ -1534,4 +1534,29 @@ export const posts = [
       ),
     ],
   },
+  {
+    slug: 'ideal-customer-profile',
+    hero: img(
+      'One ideal client picked out from a crowd of possible ones',
+      'Metaphor: on white, a loose grid of about twenty small identical navy-outlined building shapes, simple rectangles with a few window dots. One building near the centre is filled solid orange. A thin navy circle drawn around the orange building, like a selection ring. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+    ),
+    inlines: [
+      img(
+        'Five parts: the firm, the problem, the trigger, the buyer, the fit',
+        'Subject: on white, five navy-outlined rounded rectangles stacked vertically like a one-page form, evenly spaced, each holding two thin navy horizontal lines. A thin navy line runs down the left side joining all five. The fifth rectangle at the bottom has a small solid orange tick mark at its right edge. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'A narrow profile that leaves most of the market outside',
+        'Subject: on white, a wide scatter of many small navy-outlined circles across the canvas. A thin navy funnel shape sits in the middle; only three small circles sit inside its narrow lower opening, and those three are filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'The company first, then the people inside it',
+        'Subject: on white, one large navy-outlined building shape on the left. A thin navy arrow points right to three small navy-outlined person figures standing side by side. The middle figure is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+      img(
+        'Seven touches landing on the same few people',
+        'Subject: on white, seven thin navy arrows arriving from different directions, all converging on one small cluster of three navy-outlined circles in the centre. The centre circle is filled solid orange. Nothing else on the canvas. Strictly flat colour: no glow, no halo, no gradient, no shadow. Flat 2D vector, uniform fine line weight, generous white space, no text.'
+      ),
+    ],
+  },
 ];
